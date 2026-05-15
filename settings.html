@@ -1,0 +1,48 @@
+<!-- ========================= settings.html ========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — Smart Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="logo-section">
+      <img src="logo.png" class="sidebar-logo" alt="Logo">
+      <h2>SMART BANK</h2>
+    </div>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="accounts.html">Customer Records</a>
+    <a href="transaction.html">Transactions</a>
+    <a href="profile.html">Customer Profile</a>
+    <a href="reports.html">Reports</a>
+    <a href="settings.html" class="active">Settings</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+    <h1>Settings</h1>
+
+    <div class="form-box">
+      <div class="input-group">
+        <label>Current Password</label>
+        <input type="password" placeholder="Enter Current Password">
+      </div>
+      <div class="input-group">
+        <label>New Password</label>
+        <input type="password" placeholder="Enter New Password">
+      </div>
+      <div class="input-group">
+        <label>Confirm New Password</label>
+        <input type="password" placeholder="Confirm New Password">
+      </div>
+      <button onclick="alert('Password Updated Successfully!')">Update Password</button>
+    </div>
+  </div>
+
+</body>
+</html>

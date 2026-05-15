@@ -1,0 +1,65 @@
+<!-- ========================= transaction-history.html ========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaction History — Smart Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="logo-section">
+      <img src="logo.png" class="sidebar-logo" alt="Logo">
+      <h2>SMART BANK</h2>
+    </div>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="transaction.html">Transactions</a>
+    <a href="transaction-history.html" class="active">Transaction History</a>
+    <a href="accounts.html">Customer Records</a>
+    <a href="create-account.html">Create Account</a>
+    <a href="manage-account.html">Manage Account</a>
+    <a href="profile.html">Customer Profile</a>
+    <a href="reports.html">Reports</a>
+    <a href="settings.html">Settings</a>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+    <h1>Transaction History</h1>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Transaction ID</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>15-05-2026</td>
+            <td>TXN001</td>
+            <td>Deposit</td>
+            <td>Rs. 5,000</td>
+            <td><span class="active-status">Success</span></td>
+          </tr>
+          <tr>
+            <td>15-05-2026</td>
+            <td>TXN002</td>
+            <td>Withdraw</td>
+            <td>Rs. 2,000</td>
+            <td><span class="active-status">Success</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>
